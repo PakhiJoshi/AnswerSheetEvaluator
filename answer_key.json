@@ -1,0 +1,52 @@
+
+{
+    "Q1": {
+        "question": "Define electric current.",
+        "answer": "Electric current is the rate of flow of electric charge through a conductor. Its SI unit is Ampere (A).",
+        "max_marks": 2,
+        "criteria": [
+            {
+                "concept": "Defines electric current as the rate of flow of electric charge.",
+                "marks": 1.5
+            },
+            {
+                "concept": "Identifies Ampere (A) as the SI unit of electric current.",
+                "marks": 0.5
+            }
+        ]
+    },
+    "Q2": {
+        "question": "State Ohm's law.",
+        "answer": "Ohm's law states that current flowing through a conductor is directly proportional to the potential difference across its ends, provided temperature and other physical conditions remain constant.",
+        "max_marks": 3,
+        "criteria": [
+            {
+                "concept": "States that current is directly proportional to potential difference across a conductor.",
+                "marks": 2
+            },
+            {
+                "concept": "Mentions that temperature and other physical conditions must remain constant.",
+                "marks": 1
+            }
+        ]
+    },
+    "Q3": {
+        "question": "Define electrical power and give its formula.",
+        "answer": "Electrical power is the rate at which electrical energy is consumed. Its formula is P = VI, where P is power, V is voltage and I is current. Its SI unit is watt (W).",
+        "max_marks": 3,
+        "criteria": [
+            {
+                "concept": "Defines electrical power as the rate of consumption of electrical energy.",
+                "marks": 1.5
+            },
+            {
+                "concept": "Gives the correct formula P = VI.",
+                "marks": 1
+            },
+            {
+                "concept": "Identifies the variables and SI unit watt (W).",
+                "marks": 0.5
+            }
+        ]
+    }
+}

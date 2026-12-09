@@ -1,0 +1,83 @@
+[
+    {
+        "question": "Q1",
+        "extracted_answer": "to de Science-Electricily quesy . define Electric Governors . gehny . Electric surveys is the made of flour of electric change . through a conductor . It's SI until amperature (AN . cis .",
+        "model_answer": "Electric current is the rate of flow of electric charge through a conductor. Its SI unit is Ampere (A).",
+        "semantic_similarity": 0.429,
+        "rubric_details": [
+            {
+                "criterion": "Defines electric current as the rate of flow of electric charge.",
+                "similarity": 0.402,
+                "maximum_marks": 1.5,
+                "marks_awarded": 0.0
+            },
+            {
+                "criterion": "Identifies Ampere (A) as the SI unit of electric current.",
+                "similarity": 0.35,
+                "maximum_marks": 0.5,
+                "marks_awarded": 0.0
+            }
+        ],
+        "marks_awarded": 0.0,
+        "maximum_marks": 2,
+        "confidence": "Low",
+        "reason": "Possible OCR errors detected. Human verification required.",
+        "human_review_required": true
+    },
+    {
+        "question": "Q2",
+        "extracted_answer": "2. qa. state Ohm's law . depth . According to Ohris's laws , the current flowing through a conductor is directly proportional to the # provided the Republican and Northern Physicians . conditions . gremaining constant . a",
+        "model_answer": "Ohm's law states that current flowing through a conductor is directly proportional to the potential difference across its ends, provided temperature and other physical conditions remain constant.",
+        "semantic_similarity": 0.707,
+        "rubric_details": [
+            {
+                "criterion": "States that current is directly proportional to potential difference across a conductor.",
+                "similarity": 0.583,
+                "maximum_marks": 2,
+                "marks_awarded": 1.0
+            },
+            {
+                "criterion": "Mentions that temperature and other physical conditions must remain constant.",
+                "similarity": 0.231,
+                "maximum_marks": 1,
+                "marks_awarded": 0.0
+            }
+        ],
+        "marks_awarded": 1.0,
+        "maximum_marks": 3,
+        "confidence": "Low",
+        "reason": "Possible OCR errors detected. Human verification required.",
+        "human_review_required": true
+    },
+    {
+        "question": "Q3",
+        "extracted_answer": "93. Explain the relationship thus electrical power , and voltage . current . Electrical power , is the state , at which album . consumed . electrical energy is the formula is - p.vi nethere , p-pomey . V-voltage . I - Current electrical powers is neat ( W. ) . sr unit of yhe",
+        "model_answer": "Electrical power is the rate at which electrical energy is consumed. Its formula is P = VI, where P is power, V is voltage and I is current. Its SI unit is watt (W).",
+        "semantic_similarity": 0.763,
+        "rubric_details": [
+            {
+                "criterion": "Defines electrical power as the rate of consumption of electrical energy.",
+                "similarity": 0.628,
+                "maximum_marks": 1.5,
+                "marks_awarded": 0.75
+            },
+            {
+                "criterion": "Gives the correct formula P = VI.",
+                "similarity": 0.36,
+                "maximum_marks": 1,
+                "marks_awarded": 0.0
+            },
+            {
+                "criterion": "Identifies the variables and SI unit watt (W).",
+                "similarity": 0.429,
+                "maximum_marks": 0.5,
+                "marks_awarded": 0.0
+            }
+        ],
+        "marks_awarded": 0.75,
+        "maximum_marks": 3,
+        "confidence": "Low",
+        "reason": "Possible OCR errors detected. Human verification required.",
+        "human_review_required": true
+    }
+]

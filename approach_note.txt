@@ -1,0 +1,17 @@
+ Approach Note – Handwritten Answer Evaluation Pipeline
+
+1. The system accepts handwritten answer-sheet images as input.
+2. OpenCV is used for image preprocessing, including resizing, denoising and contrast enhancement.
+3. The preprocessed image is segmented into text regions using image-processing techniques.
+4. TrOCR (microsoft/trocr-base-handwritten) is used to recognize handwritten text.
+5. Extracted text and corresponding image-region names are stored in JSON format.
+6. The OCR output is grouped question-wise using line-position information for the selected sample.
+7. A separate answer key stores the expected answers and maximum marks for each question.
+8. Sentence Transformers (all-MiniLM-L6-v2) generates sentence embeddings for semantic comparison.
+9. Cosine similarity is calculated between each extracted answer and its reference answer.
+10. Provisional marks are calculated using the similarity score and maximum marks.
+11. Confidence labels are assigned using similarity thresholds and OCR warning checks.
+12. Answers with low confidence are flagged for human verification.
+13. Evaluation results are exported into JSON and CSV files.
+14. The pipeline is modular, allowing preprocessing, OCR, structuring and evaluation to be tested separately.
+15. Current limitations include OCR errors, sample-specific line grouping and the need for rubric-based validation of marks.

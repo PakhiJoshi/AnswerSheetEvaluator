@@ -1,0 +1,11 @@
+
+opencv-python
+numpy
+Pillow
+torch
+torchvision
+transformers
+sentencepiece
+sentence-transformers
+scikit-learn
+pandas

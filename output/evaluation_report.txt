@@ -1,0 +1,45 @@
+HANDWRITTEN ANSWER EVALUATION REPORT
+=============================================
+
+Question: Q1
+Extracted Answer: to de Science-Electricily quesy . define Electric Governors . gehny . Electric surveys is the made of flour of electric change . through a conductor . It's SI until amperature (AN . cis .
+Marks: 0.0 / 2
+Confidence: Low
+Reason: Possible OCR errors detected. Human verification required.
+Human Review Required: True
+
+Rubric Breakdown:
+- Defines electric current as the rate of flow of electric charge.: 0.0 / 1.5
+- Identifies Ampere (A) as the SI unit of electric current.: 0.0 / 0.5
+
+---------------------------------------------
+
+Question: Q2
+Extracted Answer: 2. qa. state Ohm's law . depth . According to Ohris's laws , the current flowing through a conductor is directly proportional to the # provided the Republican and Northern Physicians . conditions . gremaining constant . a
+Marks: 1.0 / 3
+Confidence: Low
+Reason: Possible OCR errors detected. Human verification required.
+Human Review Required: True
+
+Rubric Breakdown:
+- States that current is directly proportional to potential difference across a conductor.: 1.0 / 2
+- Mentions that temperature and other physical conditions must remain constant.: 0.0 / 1
+
+---------------------------------------------
+
+Question: Q3
+Extracted Answer: 93. Explain the relationship thus electrical power , and voltage . current . Electrical power , is the state , at which album . consumed . electrical energy is the formula is - p.vi nethere , p-pomey . V-voltage . I - Current electrical powers is neat ( W. ) . sr unit of yhe
+Marks: 0.75 / 3
+Confidence: Low
+Reason: Possible OCR errors detected. Human verification required.
+Human Review Required: True
+
+Rubric Breakdown:
+- Defines electrical power as the rate of consumption of electrical energy.: 0.75 / 1.5
+- Gives the correct formula P = VI.: 0.0 / 1
+- Identifies the variables and SI unit watt (W).: 0.0 / 0.5
+
+---------------------------------------------
+
+Total Marks: 1.75 / 8
+Answers Requiring Review: 3
